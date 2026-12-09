@@ -1,6 +1,5 @@
-# AC_Particulas
-Particle system
-
+# Trabalho da cadeira de Animação Computadorizada
+Sistema de particulas
 
 ## Keys to enable particles
 Press "1" to enable explosion (one time)\
