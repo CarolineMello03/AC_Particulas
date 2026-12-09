@@ -1,5 +1,5 @@
 # Trabalho da cadeira de Animação Computadorizada
-Sistema de particulas
+Sistema de particulas - Godot 4
 
 ## Keys to enable particles
 Press "1" to enable explosion (one time)\
